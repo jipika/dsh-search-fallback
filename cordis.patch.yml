@@ -1,0 +1,4 @@
+# dsh-search-fallback — bundle 层：只插入基础行，配置由 profile 的 cordis.patch.yml 覆盖。
+- insert:
+    - id: dsh-search-fallback
+      name: dsh-search-fallback

@@ -1,0 +1,26 @@
+{
+  "name": "dsh-search-fallback",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "搜索兜底：注册 search-fallback provider，先跑 modsearch 引擎链，全部失败时自动退回免费无 key 的 Bing HTML 搜索。",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "lib/index.js",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
